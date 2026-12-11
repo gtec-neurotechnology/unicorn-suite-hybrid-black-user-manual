@@ -36,27 +36,27 @@
 
 ### Programming Interfaces
 
-[Unicorn APIs](https://github.com/unicorn-bi/Unicorn-Hybrid-Black-Windows-APIs)<br/>
-&nbsp;&nbsp;&nbsp;[Unicorn C API](https://github.com/unicorn-bi/Unicorn-Hybrid-Black-Windows-APIs/blob/main/c-api/unicorn-c-api.md)<br/>
-&nbsp;&nbsp;&nbsp;[Unicorn .NET API](https://github.com/unicorn-bi/Unicorn-Hybrid-Black-Windows-APIs/blob/main/dotnet-api/unicorn-dotnet-api.md)<br/>
-&nbsp;&nbsp;&nbsp;[Unicorn Python API](https://github.com/unicorn-bi/Unicorn-Hybrid-Black-Windows-APIs/blob/main/python-api/unicorn-python-api.md)<br/>
-&nbsp;&nbsp;&nbsp;[Unicorn Simulink Interface](https://github.com/unicorn-bi/Unicorn-Hybrid-Black-Windows-APIs/blob/main/simulink-interface/unicorn-simulink-interface.md)<br/>
+[Unicorn APIs](https://github.com/gtec-neurotechnology/unicorn-hybrid-black-windows-apis)<br/>
+&nbsp;&nbsp;&nbsp;[Unicorn C API](https://github.com/gtec-neurotechnology/unicorn-hybrid-black-windows-apis/blob/main/c-api/unicorn-c-api.md)<br/>
+&nbsp;&nbsp;&nbsp;[Unicorn .NET API](https://github.com/gtec-neurotechnology/unicorn-hybrid-black-windows-apis/blob/main/dotnet-api/unicorn-dotnet-api.md)<br/>
+&nbsp;&nbsp;&nbsp;[Unicorn Python API](https://github.com/gtec-neurotechnology/unicorn-hybrid-black-windows-apis/blob/main/python-api/unicorn-python-api.md)<br/>
+&nbsp;&nbsp;&nbsp;[Unicorn Simulink Interface](https://github.com/gtec-neurotechnology/unicorn-hybrid-black-windows-apis/blob/main/simulink-interface/unicorn-simulink-interface.md)<br/>
 
-[Unicorn Network Interfaces](https://github.com/unicorn-bi/Unicorn-Network-Interfaces-Hybrid-Black/tree/main)<br/>
-&nbsp;&nbsp;&nbsp;[Unicorn LSL](https://github.com/unicorn-bi/Unicorn-Network-Interfaces-Hybrid-Black/tree/main/LSL)<br/>
-&nbsp;&nbsp;&nbsp;[Unicorn UDP](https://github.com/unicorn-bi/Unicorn-Network-Interfaces-Hybrid-Black/tree/main/UDP)<br/>
+[Unicorn Network Interfaces](https://github.com/gtec-neurotechnology/unicorn-network-interfaces-hybrid-black/tree/main)<br/>
+&nbsp;&nbsp;&nbsp;[Unicorn LSL](https://github.com/gtec-neurotechnology/unicorn-network-interfaces-hybrid-black/tree/main/LSL)<br/>
+&nbsp;&nbsp;&nbsp;[Unicorn UDP](https://github.com/gtec-neurotechnology/unicorn-network-interfaces-hybrid-black/tree/main/UDP)<br/>
 
-[Unicorn Unity Interface](https://github.com/unicorn-bi/Unicorn-Hybrid-Black-Unity-Interface)<br/>
+[Unicorn Unity Interface](https://github.com/gtec-neurotechnology/unicorn-hybrid-black-unity-interface)<br/>
 
 ### Applications
-[Unicorn Recorder](https://github.com/unicorn-bi/Unicorn-Recorder-Hybrid-Black)<br/>
-[Unicorn Bandpower](https://github.com/unicorn-bi/Unicorn-Bandpower-Hybrid-Black)<br/>
-[Unicorn Blondy Check](https://github.com/unicorn-bi/Unicorn-Blondy-Check-Hybrid-Black)<br/>
-[Unicorn Speller](https://github.com/unicorn-bi/Unicorn-Speller-Hybrid-Black)<br/>
-[Unicorn Painting](https://github.com/unicorn-bi/Unicorn-Speller-Hybrid-Black)<br/>
-[Brainbuddy](https://github.com/unicorn-bi/Unicorn-Games-Hybrid-Black)<br/>
-[Platformer](https://github.com/unicorn-bi/Unicorn-Games-Hybrid-Black)<br/>
-[Puzzle Game](https://github.com/unicorn-bi/Unicorn-Games-Hybrid-Black)<br/>
+[Unicorn Recorder](https://github.com/gtec-neurotechnology/unicorn-recorder-hybrid-black)<br/>
+[Unicorn Bandpower](https://github.com/gtec-neurotechnology/unicorn-bandpower-hybrid-black)<br/>
+[Unicorn Blondy Check](https://github.com/gtec-neurotechnology/unicorn-blondy-check-hybrid-black)<br/>
+[Unicorn Speller](https://github.com/gtec-neurotechnology/unicorn-speller-hybrid-black)<br/>
+[Unicorn Painting](https://github.com/gtec-neurotechnology/unicorn-speller-hybrid-black)<br/>
+[Brainbuddy](https://github.com/gtec-neurotechnology/unicorn-games-hybrid-black)<br/>
+[Platformer](https://github.com/gtec-neurotechnology/unicorn-games-hybrid-black)<br/>
+[Puzzle Game](https://github.com/gtec-neurotechnology/unicorn-games-hybrid-black)<br/>
 
 ## Glossary
 
